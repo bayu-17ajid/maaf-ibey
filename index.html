@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baikan Yah Ibeyy ❤️</title>
+  <meta name="description" content="Permintaan maaf paling tulus dari hati untuk ibeyy tersayang ❤️" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-content">
+      <div class="loading-heart">💖</div>
+      <h2 class="loading-text">Terima Kasih Ibeyyy ❤️</h2>
+      <div class="loading-bar-container">
+        <div class="loading-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FALLING HEARTS BACKGROUND ===== -->
+  <div id="hearts-bg" class="hearts-background"></div>
+
+  <!-- ===== FLOATING HEARTS ===== -->
+  <div id="floating-hearts" class="floating-hearts"></div>
+
+  <!-- ===== CONFETTI CONTAINER ===== -->
+  <div id="confetti-container" class="confetti-container"></div>
+
+  <!-- ===== MAIN CARD ===== -->
+  <main id="main-card" class="main-wrapper">
+    <div class="love-card">
+      <!-- Photo Section -->
+      <div class="photo-section">
+        <div class="photo-frame">
+          <img 
+            id="couple-photo"
+            src="c2041659-e0cd-481f-b2a6-c1535e8b9782.jpg" 
+            alt="Foto Kita Berdua" 
+            onerror="this.src='photo.jpg'"
+          />
+          <div class="photo-overlay">
+            <span>💕</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Content -->
+      <div class="text-content">
+        <h1 class="main-title">
+          <span class="title-line">Baikan Yah</span>
+          <span class="title-highlight">Ibeyy❤️</span>
+        </h1>
+        
+        <p class="subtitle">
+          Akuloh tau kalo banyak salah&hellip; kita loh harus Baikan biar bisa sama Terus. 
+          Jangan Bete Lagi yah sayang&hellip; loh kita sudah selama ini yahh? 🥺💕
+        </p>
+
+        <div class="divider">
+          <span>💌</span>
+        </div>
+      </div>
+
+      <!-- Dodge Message -->
+      <div id="dodge-message" class="dodge-message hidden">
+        <p id="dodge-text"></p>
+      </div>
+
+      <!-- Extra plea after 10 dodges -->
+      <div id="extra-plea" class="extra-plea hidden">
+        <p>Kita Loh harus maapan PLISSSS ❤️</p>
+      </div>
+
+      <!-- Buttons Section -->
+      <div class="buttons-section" id="buttons-section">
+        <button id="btn-yes" class="btn btn-yes" onclick="handleYes()">
+          <span class="btn-icon">❤️</span>
+          <span class="btn-text">Maafin Ibeyy Yeayy❤️</span>
+        </button>
+
+        <button id="btn-no" class="btn btn-no">
+          <span class="btn-icon">😢</span>
+          <span class="btn-text">Belum Maaf 😢</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== SUCCESS POPUP ===== -->
+  <div id="success-overlay" class="success-overlay hidden">
+    <div class="success-popup">
+      <div class="success-hearts">
+        <span>💖</span><span>💕</span><span>💗</span>
+      </div>
+      <h2 class="success-title">Yeayyy! 🥹❤️</h2>
+      <p class="success-message">
+        Terima kasih sayang 🥹❤️<br/>
+        Aku Loh nda akan bikin ibeyy Kecewa lagii.
+      </p>
+      <div class="success-emoji">🥰💑💖</div>
+    </div>
+  </div>
+
+  <!-- ===== AUDIO ===== -->
+  <audio id="romantic-music" loop preload="auto">
+    <source src="Adrian Khalif - 2001x (Lirik Lagu).mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
